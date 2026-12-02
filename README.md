@@ -81,12 +81,6 @@ class Sun:
 
 ---
 
-### 📌 精選專案
-
-- [slimefun-zh-tw](https://github.com/qwer2415wy/slimefun-zh-tw) — 我的 Slimefun 5 繁體中文翻譯插件，目前最有成就感的一個
-
----
-
 ### 🌐 找到我
 
 <p align="center">
